@@ -132,6 +132,7 @@ class NODE_MT_gn_curve_operations_base(node_add_menu.NodeMenu):
         self.node_operator(layout, "GeometryNodeFillCurve")
         self.node_operator(layout, "GeometryNodeFilletCurve")
         self.node_operator(layout, "GeometryNodeInterpolateCurves")
+        self.node_operator(layout, "GeometryNodeOffsetCurve")
         self.node_operator(layout, "GeometryNodeResampleCurve")
         self.node_operator(layout, "GeometryNodeReverseCurve")
         self.node_operator(layout, "GeometryNodeSubdivideCurve")

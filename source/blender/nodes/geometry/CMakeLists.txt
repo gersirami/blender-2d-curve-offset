@@ -54,6 +54,7 @@ set(SRC
   nodes/node_geo_curve_endpoint_selection.cc
   nodes/node_geo_curve_fill.cc
   nodes/node_geo_curve_fillet.cc
+  nodes/node_geo_curve_offset.cc
   nodes/node_geo_curve_handle_type_selection.cc
   nodes/node_geo_curve_length.cc
   nodes/node_geo_curve_primitive_arc.cc
@@ -361,6 +362,7 @@ set(LIB
   bf_io_csv
   PRIVATE bf::intern::atomic
   PRIVATE bf::extern::xxhash
+  PRIVATE bf::extern::clipper2
   PRIVATE bf::render
   PRIVATE bf::windowmanager
   PRIVATE bf::dependencies::optional::gmp

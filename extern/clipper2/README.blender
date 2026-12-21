@@ -1,0 +1,34 @@
+Clipper2
+========
+
+External library used to implement the 2D "Offset Curve" (Curve Offset)
+Geometry node in Blender.
+
+Library name   : Clipper2
+Repository     : https://github.com/AngusJohnson/Clipper2
+Version        : 3.0.0
+License        : Boost Software License - Version 1.0 (BSL-1.0), see ./LICENSE
+Date imported  : 2026-12-20
+
+Usage in Blender
+----------------
+- Compiled library target:  bf::extern::clipper2  (see ./CMakeLists.txt)
+- Linked by the geometry nodes module; used by
+  source/blender/nodes/geometry/nodes/node_geo_curve_offset.cc
+
+Local modifications
+-------------------
+- CMakeLists.txt: added for Blender's extern/ integration (blender_add_lib,
+  bf::extern::clipper2 alias, MSVC warning suppression). The vendored
+  Clipper2 header and source files are otherwise unmodified.
+
+Note
+----
+- Only the headers/sources required by CMakeLists.txt are included
+  (clipper.core.h, clipper.engine.{h,cpp}, clipper.offset.{h,cpp},
+  clipper.rectclip.{h,cpp}, and the clipper.minkowski.h/clipper.h/
+  clipper.export.h/clipper.version.h public headers). The upstream
+  examples/, tests/ and benchmark/ projects are intentionally not vendored.
+- Because Clipper2 is BSL-1.0 (not GPL-compatible), add a BSL-1.0 license
+  notice to doc/license/ before distributing compiled Blender binaries that
+  link this library.
