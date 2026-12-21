@@ -13,6 +13,14 @@ motion tracking and video editing.
 
 ![Blender screenshot](https://code.blender.org/wp-content/uploads/2018/12/springrg.jpg "Blender screenshot")
 
+> **Unofficial fork**
+> This is an unofficial community fork based on Blender 5.3.1. It adds a
+> Clipper2-based **"2D Curve Offset"** Geometry node. The vendored Clipper2
+> (v3.0.0) is licensed under the **Boost Software License 1.0 (BSL-1.0)** —
+> see `extern/clipper2/LICENSE`. Because BSL-1.0 is not GPL-compatible, add a
+> BSL-1.0 license notice to `doc/license/` before distributing compiled
+> Blender binaries that link this library.
+
 Project Pages
 -------------
 
